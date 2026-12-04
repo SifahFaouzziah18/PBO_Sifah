@@ -27,7 +27,7 @@ public class Barang extends ItemSewa {
         super(namaItem, hargaDasar);
     }
 
-    public void setPilihan(int pilihan) { // mengatur
+    public void setPilihan(int pilihan) { 
         this.pilihan = pilihan;
         switch (pilihan) {
             case 1: namaItem = "Tenda Dome 4 orang"; hargaDasar = 50000; break;
