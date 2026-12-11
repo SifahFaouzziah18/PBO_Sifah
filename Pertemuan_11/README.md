@@ -36,10 +36,10 @@ Baris System.out.println("B"); tidak tercetak. Array angka hanya memiliki indeks
 ## Soal 2 — Identifikasi Jenis Exception
 Sebutkan nama class Exception di Java yang akan muncul pada masing-masing potongan kode berikut:
 
-int hasil = 15 / 0;
-String nama = null; System.out.println(nama.length());
-int nilai = Integer.parseInt("sepuluh");
-int[] data = {1, 2}; System.out.println(data[5]);
+1. int hasil = 15 / 0;
+2. String nama = null; System.out.println(nama.length());
+3. int nilai = Integer.parseInt("sepuluh");
+4. int[] data = {1, 2}; System.out.println(data[5]);
 
 ### Jawaban:  
 - int hasil = 15 / 0; = ArithmeticException (pembagian bilangan bulat dengan nol).
