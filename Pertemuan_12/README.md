@@ -18,7 +18,7 @@
 - [🚗 Soal 2 - Biaya Parkir](#-soal-2---biaya-parkir)
 - [📦 Soal 3 - Jasa Pengiriman](#-soal-3---jasa-pengiriman)
 - [🧠 Konsep yang Dipakai](#-konsep-yang-dipakai)
-- [▶️ Cara Menjalankan](#️-cara-menjalankan)
+
 
 ---
 
